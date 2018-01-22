@@ -14,3 +14,6 @@ Sync all updates every 15 secs
 
 Background app Refresh
 
+
+[Possible Future Features](https://github.com/bunkerrh/YouSee/wiki/Possible-Future-Features)
+
